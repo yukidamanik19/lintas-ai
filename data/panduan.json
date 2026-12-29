@@ -1,0 +1,6 @@
+[
+ {"id":"SIM-01","revisi":"1","keywords":["stok","suku","cadang","sparepart","ada","kampas","rem","tersedia","komponen"],"text":"Verifikasi stok di cabang dan kecocokan kendaraan dengan tim suku cadang. Jumlah yang terlihat tidak menjamin ketersediaan saat pemesanan."},
+ {"id":"SIM-02","revisi":"1","keywords":["jadwal","slot","servis","pasang","dipasang","booking","reservasi","bengkel"],"text":"Tawarkan pilihan slot setelah pengecekan. Penjadwalan memerlukan konfirmasi Service Advisor dan persetujuan pelanggan."},
+ {"id":"SIM-03","revisi":"1","keywords":["invoice","dokumen","nota","tagihan","faktur","garansi","klaim"],"text":"Pastikan identitas penerima dan nomor pekerjaan sebelum meneruskan dokumen. Status klaim perlu diverifikasi oleh petugas."},
+ {"id":"SIM-04","revisi":"1","keywords":["teknis","kerusakan","ulang","berisik","bahaya","indikator","rusak","kendala"],"text":"Eskalasi keluhan teknis kepada Service Advisor. Masalah keselamatan harus ditinjau kepala bengkel. Jangan memberikan diagnosis jarak jauh."}
+]

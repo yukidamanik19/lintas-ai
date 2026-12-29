@@ -1,0 +1,185 @@
+[
+  {
+    "alias": "Lintang Logistik",
+    "pic": "Pak Adi",
+    "wo": "WO-261260",
+    "channel": "Chat",
+    "chat": [
+      [
+        "staf",
+        "Senin",
+        "09:00",
+        "Selamat pagi, Pak Adi. Bagaimana kondisi truk setelah servis kemarin?"
+      ],
+      [
+        "pelanggan",
+        "Senin",
+        "09:16",
+        "Pagi, Mbak. Servisnya bagus, truk sudah jalan lagi."
+      ],
+      [
+        "pelanggan",
+        "Senin",
+        "09:36",
+        "Oh iya, kampas rem yang kemarin itu gimana ya? Katanya mau dicek dulu."
+      ],
+      [
+        "staf",
+        "Senin",
+        "09:40",
+        "Baik Pak, saya koordinasikan dulu dengan bagian sparepart."
+      ],
+      [
+        "pelanggan",
+        "Senin",
+        "11:30",
+        "Soalnya Jumat truknya sudah mau dipakai kirim barang ke Jambi."
+      ],
+      [
+        "staf",
+        "Senin",
+        "13:15",
+        "Kami akan kabari kembali paling lambat besok pagi ya, Pak."
+      ],
+      [
+        "pelanggan",
+        "Senin",
+        "14:20",
+        "Siap, saya tunggu kabarnya ya, Mbak."
+      ]
+    ]
+  },
+  {
+    "alias": "Musi Trans",
+    "pic": "Bu Sari",
+    "wo": "WO-261259",
+    "channel": "Telepon",
+    "chat": [
+      [
+        "staf",
+        "Senin",
+        "12:43",
+        "Izin menanyakan kondisi kendaraan setelah perbaikan."
+      ],
+      [
+        "pelanggan",
+        "Senin",
+        "12:45",
+        "Setelah servis kemarin mesin masih berisik. Tolong bantu periksa ulang."
+      ],
+      [
+        "staf",
+        "Senin",
+        "12:46",
+        "Saya akan memberi kabar paling lambat hari ini pukul 14.00, Bu."
+      ]
+    ]
+  },
+  {
+    "alias": "Sagara Distribusi",
+    "pic": "Pak Jaya",
+    "wo": "WO-261258",
+    "channel": "Email",
+    "chat": [
+      [
+        "pelanggan",
+        "Senin",
+        "11:20",
+        "Minta salinan invoice kemarin ya."
+      ],
+      [
+        "pelanggan",
+        "Senin",
+        "11:21",
+        "Sekalian tolong cek stok filter oli."
+      ],
+      [
+        "staf",
+        "Senin",
+        "11:30",
+        "Baik, kami akan mengecek kedua permintaan tersebut."
+      ],
+      [
+        "pelanggan",
+        "Senin",
+        "12:28",
+        "Yang tadi bagaimana?"
+      ]
+    ],
+    "multi": true
+  },
+  {
+    "alias": "Pilar Mandiri",
+    "pic": "Bu Nia",
+    "wo": "WO-261257",
+    "channel": "Chat",
+    "chat": [
+      [
+        "pelanggan",
+        "Senin",
+        "11:55",
+        "Mau booking servis berikutnya, ada jadwal besok?"
+      ]
+    ]
+  },
+  {
+    "alias": "Sembilang Cargo",
+    "pic": "Pak Budi",
+    "wo": "WO-261256",
+    "channel": "Chat",
+    "chat": [
+      [
+        "pelanggan",
+        "Senin",
+        "10:42",
+        "Fakturnya belum masuk, bisa kirim ulang?"
+      ],
+      [
+        "staf",
+        "Senin",
+        "10:46",
+        "Kami akan menghubungi admin servis hari ini."
+      ]
+    ]
+  },
+  {
+    "alias": "Aruna Wisata",
+    "pic": "Bu Rini",
+    "wo": "WO-261255",
+    "channel": "Chat",
+    "chat": [
+      [
+        "pelanggan",
+        "Senin",
+        "10:12",
+        "Apakah komponen ini masih masuk garansi?"
+      ],
+      [
+        "staf",
+        "Senin",
+        "10:16",
+        "Mohon konfirmasi bagian yang dimaksud ya, Bu."
+      ]
+    ]
+  },
+  {
+    "alias": "Lintang Logistik",
+    "pic": "Pak Adi",
+    "wo": "WO-261253",
+    "channel": "Chat",
+    "chat": [
+      [
+        "pelanggan",
+        "Jumat",
+        "14:10",
+        "Terima kasih, semuanya beres. Pelayanannya ramah."
+      ],
+      [
+        "staf",
+        "Jumat",
+        "14:11",
+        "Terima kasih, Pak. Apresiasi Bapak sudah kami teruskan."
+      ]
+    ]
+  }
+]
